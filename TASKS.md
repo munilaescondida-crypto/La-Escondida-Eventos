@@ -28,7 +28,9 @@
 - [x] Agregada aclaración 15 vs 16 de agosto + dato destacado "+7.000 asistentes esperados" en la sección de info del evento.
 - [x] Nueva sección "Ollas Populares" (espíritu solidario + cita del intendente Caballero).
 - [x] Nueva sección "Hospedate en La Escondida" (familias ofrecen alojamiento, CTA de WhatsApp para consultar).
-- [ ] Hora exacta del festival (por ahora dice "A confirmar" en la sección de info del evento).
+- [x] Confirmado por Fabricio: el 15 de agosto es el "Día de la Destreza Criolla" en la cancha de balastro, y el 16 de agosto es la Competencia Gastronómica y Festival en el Paraje Kilómetro 548. Actualizada la sección de info del evento con las dos jornadas y sedes.
+- [ ] Hora exacta de cada jornada (por ahora dice "A confirmar" en la sección de info del evento).
+- [ ] Ubicación/coordenadas de la "cancha de balastro" (día 15) para eventualmente sumar un segundo mapa — por ahora el mapa embebido solo muestra el Paraje Km 548 (día 16).
 - [ ] Imagen/info de sorteos y premios 2026 (la sección quedó quitada del HTML hasta tener el material nuevo).
 - [x] Fotos nuevas: banco de 167 fotos oficiales del 3er festival en `img/evento anterior/`. Se usan 3 como destacadas en "Así fue el 3° Festival" y 4 en la galería. El resto se enlaza vía botón "Ver todas las fotos" al Google Drive de Fabricio.
 - [x] Texto de ganadores del 3er festival (compartido por Fabricio desde Facebook) agregado como sección "Edición anterior", con el top 10 y el texto de agradecimiento.
